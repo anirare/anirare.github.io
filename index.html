@@ -111,8 +111,8 @@ body.retro .wrap{max-width:none;padding:0}
 body.retro .wrap>header,body.retro .wrap>footer{display:none}
 .stage{position:relative;min-height:100vh;overflow:hidden;color:#f2f4ff;font-family:VT323,monospace;background:linear-gradient(180deg,#0d1640 0%,#0a1030 60%,#070b22 100%)}
 .stage .art{position:absolute;inset:0;overflow:hidden;isolation:isolate;background:#0b0820}
-.stage .art::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,6,26,.55),rgba(8,6,26,.55)),url(img/daily_blur.jpg) center 30%/cover;z-index:-2}
-.stage .art .pic{position:absolute;top:0;bottom:0;right:max(0px,calc(50% - 560px));aspect-ratio:1272/1620;background:url(img/daily_bg.jpg) center/100% 100%;z-index:-1;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 92%,transparent)}
+.stage .art::before{content:"";position:absolute;inset:0;background:linear-gradient(rgba(8,6,26,.55),rgba(8,6,26,.55)),url(daily_blur.jpg) center 30%/cover;z-index:-2}
+.stage .art .pic{position:absolute;top:0;bottom:0;right:max(0px,calc(50% - 560px));aspect-ratio:1272/1620;background:url(daily_bg.jpg) center/100% 100%;z-index:-1;-webkit-mask:linear-gradient(90deg,transparent,#000 14%,#000 92%,transparent);mask:linear-gradient(90deg,transparent,#000 14%,#000 92%,transparent)}
 .stage .art .pic img{position:absolute;left:47.2%;bottom:5.6%;width:23%;transform:translateX(-48%);animation:heroIdle 2.4s steps(6) infinite;transform-origin:50% 100%}
 .stage .art .pic i{will-change:transform;position:absolute;width:8px;height:6px;background:#ffb7d5;top:-10px;animation:petal linear infinite;opacity:.9}
 @keyframes heroIdle{0%,100%{transform:translateX(-48%) translateY(0)}50%{transform:translateX(-48%) translateY(-1.2%)}}
@@ -255,8 +255,8 @@ body.retro .wrap>header,body.retro .wrap>footer{display:none}
 body.party{background:#06081c}
 body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wrap>footer{display:none}
 .pty{background:none!important;border:0!important;box-shadow:none!important;border-radius:0;min-height:100vh;padding:18px clamp(12px,3vw,32px) 40px!important;color:#f2f4ff;font-family:VT323,monospace;font-size:22px;position:relative;isolation:isolate;box-sizing:border-box}
-.pty::before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(rgba(6,8,28,.55),rgba(6,8,28,.8)),url(img/party_blur.jpg) center/cover}
-.pty::after{content:"";position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);aspect-ratio:360/640;z-index:-1;background:linear-gradient(rgba(6,8,28,.35),rgba(6,8,28,.7)),url(img/party_bg.jpg) center/cover;image-rendering:pixelated;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
+.pty::before{content:"";position:fixed;inset:0;z-index:-2;background:linear-gradient(rgba(6,8,28,.55),rgba(6,8,28,.8)),url(party_blur.jpg) center/cover}
+.pty::after{content:"";position:fixed;top:0;bottom:0;left:50%;transform:translateX(-50%);aspect-ratio:360/640;z-index:-1;background:linear-gradient(rgba(6,8,28,.35),rgba(6,8,28,.7)),url(party_bg.jpg) center/cover;image-rendering:pixelated;-webkit-mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent);mask:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent)}
 .pbar{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;max-width:1060px;margin:0 auto 10px}
 .ptitle{font-size:clamp(30px,4vw,52px)!important}
 .pnet{font:400 12px Silkscreen,monospace;letter-spacing:3px;color:#7ce8ff}
@@ -361,7 +361,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
 .pplay .pused{max-height:64px;overflow:auto;margin-top:8px}
 @media(max-height:760px){.pplay .pused{display:none}}
 /* ===== party v2: cleaner glass cards, motion, in-place explosion ===== */
-.pty::before{background:radial-gradient(1200px 600px at 50% -10%,rgba(255,79,109,.22),transparent 60%),radial-gradient(900px 500px at 100% 110%,rgba(63,208,255,.18),transparent 60%),linear-gradient(rgba(6,8,28,.6),rgba(6,8,28,.86)),url(img/party_blur.jpg) center/cover}
+.pty::before{background:radial-gradient(1200px 600px at 50% -10%,rgba(255,79,109,.22),transparent 60%),radial-gradient(900px 500px at 100% 110%,rgba(63,208,255,.18),transparent 60%),linear-gradient(rgba(6,8,28,.6),rgba(6,8,28,.86)),url(party_blur.jpg) center/cover}
 .pty::after{opacity:.55}
 .pbox,.pcard{background:linear-gradient(180deg,rgba(22,28,72,.78),rgba(10,14,42,.82));border:1px solid rgba(140,160,255,.28)!important;border-radius:16px;box-shadow:0 18px 40px rgba(0,0,0,.45),inset 0 1px 0 rgba(255,255,255,.08)!important;-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
 .pbox{padding:20px 22px}
@@ -515,7 +515,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
 </header>
 
 <section class="stage" id="start">
- <div class="art" aria-hidden="true"><div class="pic"><img src="img/hero.png" alt=""><i style="left:8%;animation-duration:9s;animation-delay:-1s"></i><i style="left:22%;animation-duration:12s;animation-delay:-4s"></i><i style="left:35%;animation-duration:10s;animation-delay:-7s"></i><i style="left:51%;animation-duration:13s;animation-delay:-2s"></i><i style="left:64%;animation-duration:11s;animation-delay:-5s"></i><i style="left:77%;animation-duration:9.5s;animation-delay:-8s"></i><i style="left:88%;animation-duration:14s;animation-delay:-3s"></i><i style="left:15%;animation-duration:15s;animation-delay:-10s"></i><i style="left:44%;animation-duration:12.5s;animation-delay:-6s"></i><i style="left:70%;animation-duration:10.5s;animation-delay:-9s"></i></div></div>
+ <div class="art" aria-hidden="true"><div class="pic"><img src="hero.png" alt=""><i style="left:8%;animation-duration:9s;animation-delay:-1s"></i><i style="left:22%;animation-duration:12s;animation-delay:-4s"></i><i style="left:35%;animation-duration:10s;animation-delay:-7s"></i><i style="left:51%;animation-duration:13s;animation-delay:-2s"></i><i style="left:64%;animation-duration:11s;animation-delay:-5s"></i><i style="left:77%;animation-duration:9.5s;animation-delay:-8s"></i><i style="left:88%;animation-duration:14s;animation-delay:-3s"></i><i style="left:15%;animation-duration:15s;animation-delay:-10s"></i><i style="left:44%;animation-duration:12.5s;animation-delay:-6s"></i><i style="left:70%;animation-duration:10.5s;animation-delay:-9s"></i></div></div>
  <div class="in hm">
   <div class="rbar"><span class="hbrand">ANI<i>RARE</i></span><div class="rseg"><button id="hTR">TR</button><button id="hEN">EN</button></div></div>
   <h1 class="rtitle">ANIRARE</h1>
@@ -570,7 +570,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
 </section>
 
 <section class="stage dim" id="top" hidden>
- <div class="art" aria-hidden="true"><div class="pic"><img src="img/hero.png" alt=""><i style="left:8%;animation-duration:9s;animation-delay:-1s"></i><i style="left:22%;animation-duration:12s;animation-delay:-4s"></i><i style="left:35%;animation-duration:10s;animation-delay:-7s"></i><i style="left:51%;animation-duration:13s;animation-delay:-2s"></i><i style="left:64%;animation-duration:11s;animation-delay:-5s"></i><i style="left:77%;animation-duration:9.5s;animation-delay:-8s"></i><i style="left:88%;animation-duration:14s;animation-delay:-3s"></i><i style="left:15%;animation-duration:15s;animation-delay:-10s"></i><i style="left:44%;animation-duration:12.5s;animation-delay:-6s"></i><i style="left:70%;animation-duration:10.5s;animation-delay:-9s"></i></div></div>
+ <div class="art" aria-hidden="true"><div class="pic"><img src="hero.png" alt=""><i style="left:8%;animation-duration:9s;animation-delay:-1s"></i><i style="left:22%;animation-duration:12s;animation-delay:-4s"></i><i style="left:35%;animation-duration:10s;animation-delay:-7s"></i><i style="left:51%;animation-duration:13s;animation-delay:-2s"></i><i style="left:64%;animation-duration:11s;animation-delay:-5s"></i><i style="left:77%;animation-duration:9.5s;animation-delay:-8s"></i><i style="left:88%;animation-duration:14s;animation-delay:-3s"></i><i style="left:15%;animation-duration:15s;animation-delay:-10s"></i><i style="left:44%;animation-duration:12.5s;animation-delay:-6s"></i><i style="left:70%;animation-duration:10.5s;animation-delay:-9s"></i></div></div>
  <div class="in" style="gap:22px">
   <div class="rbar"><div><h2 class="rh2" data-t="topT"></h2><p style="margin:6px 0 0;font-size:26px;color:#c9d2ff" data-t="topL"></p></div><button class="ob" style="--c:#cfd6ff" id="rHome1" data-t="rHome"></button></div>
   <div class="rpacks" id="packs"></div>
@@ -709,7 +709,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
  <div class="ringwrap"><div class="ring" id="ring">
   <div class="ringfloor" aria-hidden="true"></div>
   <ul class="rseats" id="seats"></ul>
-  <div class="oniw" id="bomb" aria-hidden="true"><div class="oglow"></div><img class="bc" src="img/bomb.png" alt=""><img class="bh" src="img/bomb_hot.png" alt=""><i class="spark"></i></div>
+  <div class="oniw" id="bomb" aria-hidden="true"><div class="oglow"></div><img class="bc" src="bomb.png" alt=""><img class="bh" src="bomb_hot.png" alt=""><i class="spark"></i></div>
  </div></div>
  <p class="pturn" id="turn"></p><p class="hint" id="pHint" aria-live="polite" style="text-align:center"></p>
  <form id="pf" class="pform" autocomplete="off">
@@ -733,7 +733,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
 </div>
 
 <script src="config.js" onerror="void 0"></script>
-<script src="vendor/supabase.js" onerror="void 0"></script>
+<script src="supabase.js" onerror="void 0"></script>
 <script src="data.js"></script>
 <script src="traits_x.js" onerror="void 0"></script>
 <script src="q2.js" onerror="void 0"></script>
@@ -1102,7 +1102,7 @@ function renderEndInf(){const l=L(),t=total(),prev=infBest(),rec=t>prev;if(rec)t
  $("again").textContent=l.infAgain}
 function shareText(){if(soloKind==="inf")return`AniRare ∞ · ${total()} M · ${picks.filter(p=>p.it).length} ✓\n${picks.map(p=>p.it?SQ[p.it.tier]:"⬛").join("")}`;const pk=(window.ANI_PACKS||[]).find(p=>p.id===packId);return`AniRare ${soloKind==="daily"?"#"+dayNo():pk.title} · ${total()}/${N()*100}\n${picks.map(p=>p.it?SQ[p.it.tier]:"⬛").join("")}`}
 const PACKS_ON=false; // series packs are paused; their art is not shipped with the site
-function renderPacks(){if(!PACKS_ON){$("packs").innerHTML="";return}const l=L(),best=packBest();$("packs").innerHTML=(window.ANI_PACKS||[]).map(p=>`<button class="rcard pack" data-id="${p.id}"><img src="img/pack_${p.id}.jpg" alt=""><span class="b"><span class="n">${esc(p.title.toUpperCase())}</span><span class="d">${esc((l.packD||{})[p.id]||"")}</span><span class="m"><span style="color:#ff6fae">${l.packQ}</span><span style="color:#ffd84a">${l.bestL}: ${best[p.id]!=null?best[p.id]:"—"}</span></span></span></button>`).join("")}
+function renderPacks(){if(!PACKS_ON){$("packs").innerHTML="";return}const l=L(),best=packBest();$("packs").innerHTML=(window.ANI_PACKS||[]).map(p=>`<button class="rcard pack" data-id="${p.id}"><img src="pack_${p.id}.jpg" alt=""><span class="b"><span class="n">${esc(p.title.toUpperCase())}</span><span class="d">${esc((l.packD||{})[p.id]||"")}</span><span class="m"><span style="color:#ff6fae">${l.packQ}</span><span style="color:#ffd84a">${l.bestL}: ${best[p.id]!=null?best[p.id]:"—"}</span></span></span></button>`).join("")}
 
 /* ================= party engine (host-authoritative; same for online and one device) ================= */
 const BOTN=["Aki","Rin","Kenji","Mei"];
@@ -1355,35 +1355,35 @@ function localStart(){const hum=names.map((n,i)=>n.trim()||`${L().pName} ${i+1}`
 
 /* ================= climb scene: canvas, hero, altitude ruler ================= */
 const THEMES={
- daily:{img:"img/daily_bg.jpg",acc:"#ff4f6d",smooth:true,pan:true,hs:.8,fit:"h",fog:{src:"img/daily_fog.png",y:240},fx:"petal",hero:"img/hero.png",heroW:292,heroH:263,heroFoot:.48,
+ daily:{img:"daily_bg.jpg",acc:"#ff4f6d",smooth:true,pan:true,hs:.8,fit:"h",fog:{src:"daily_fog.png",y:240},fx:"petal",hero:"hero.png",heroW:292,heroH:263,heroFoot:.48,
   path:[[600,1529,1],[578,1365,.85],[600,1215,.7],[645,1035,.56],[705,915,.47],[780,795,.4],[840,660,.34],[960,585,.3],[1050,495,.26],[1080,405,.23],[1050,330,.2],[960,274,.18]],
   glow:[[198,930],[330,938],[447,908],[552,870],[652,810],[885,1185],[201,615],[1125,795]],
   ms:{en:["TEMPLE STEPS","LANTERN WALK","CHERRY RIDGE","CLIFF STAIRS","SKY BRIDGE","MOON CASTLE"],tr:["TAPINAK BASAMAKLARI","FENER YOLU","KİRAZ SIRTI","YAMAÇ MERDİVENİ","GÖK KÖPRÜSÜ","AY ŞATOSU"]}},
- aot:{mech:"giant",img:"img/bg_aot.jpg",acc:"#e5484d",fx:"ash",hero:1,hs:.15,
+ aot:{mech:"giant",img:"bg_aot.jpg",acc:"#e5484d",fx:"ash",hero:1,hs:.15,
   path:[[100,300,1],[62,262,.9],[26,222,.8],[32,172,.7],[20,132,.6],[42,96,.5],[100,82,.45]],m:{top:70,clip:305,gx:160,u:.9},
   ms:{en:["OUTER TOWN","ROOFTOPS","SCAFFOLD","WALL FACE","PARAPET","WALL TOP"],tr:["DIŞ KASABA","ÇATILAR","İSKELE","SUR YÜZÜ","SİPER","SUR TEPESİ"]}},
- nr:{mech:"scroll",img:"img/bg_nr.webp",sheet:{c:5,n:15,fw:360,fh:385},acc:"#ff8a2b",fx:"ember",hero:1,hs:.2,
+ nr:{mech:"scroll",img:"bg_nr.webp",sheet:{c:5,n:15,fw:360,fh:385},acc:"#ff8a2b",fx:"ember",hero:1,hs:.2,
   path:[[200,375,1],[205,305,.9],[185,245,.8],[170,195,.7],[185,145,.6],[205,95,.5],[215,45,.42],[225,15,.36]],
   ms:{en:["VILLAGE GATE","LANTERN STREET","TEMPLE STEPS","UPPER TOWN","FOREST STAIRS","CLIFF TOP"],tr:["KÖY KAPISI","FENERLİ SOKAK","TAPINAK BASAMAKLARI","YUKARI KÖY","ORMAN MERDİVENİ","YAMAÇ TEPESİ"]}},
- bl:{mech:"portal",img:"img/bg_bl.webp",sheet:{c:5,n:15,fw:360,fh:640},acc:"#7fb2ff",fx:"spark",hero:1,hs:.2,
+ bl:{mech:"portal",img:"bg_bl.webp",sheet:{c:5,n:15,fw:360,fh:640},acc:"#7fb2ff",fx:"spark",hero:1,hs:.2,
   path:[[175,630,1],[175,560,.9],[190,500,.8],[200,440,.7],[215,380,.6],[205,340,.53],[230,300,.46],[240,270,.4],[225,240,.36],[205,215,.32]],
   ms:{en:["NIGHT STREETS","LANTERN ROAD","MOUNTAIN STAIRS","SPIRIT PATH","OUTER WALLS","MOON CASTLE"],tr:["GECE SOKAKLARI","FENER YOLU","DAĞ MERDİVENİ","RUH PATİKASI","DIŞ SURLAR","AY ŞATOSU"]}},
- op:{mech:"chest",img:"img/bg_op.webp",sheet:{c:5,n:15,fw:360,fh:640},acc:"#ffcc33",fx:"spray",hero:1,hs:.2,
+ op:{mech:"chest",img:"bg_op.webp",sheet:{c:5,n:15,fw:360,fh:640},acc:"#ffcc33",fx:"spray",hero:1,hs:.2,
   path:[[235,632,1],[215,560,.9],[150,405,.72],[110,375,.65],[150,345,.6],[120,298,.52],[190,262,.45],[140,242,.4],[170,222,.35]],
   ms:{en:["SHIP DECK","SHORELINE","SANDBARS","TREASURE ISLES","LAGOON","SKULL ISLAND"],tr:["GÜVERTE","KIYI","KUM SETLERİ","HAZİNE ADALARI","LAGÜN","KAFATASI ADASI"]}},
- pk:{mech:"catch",img:"img/bg_pk.jpg",acc:"#3ecf6e",fx:"leaf",hero:1,hs:.15,
+ pk:{mech:"catch",img:"bg_pk.jpg",acc:"#3ecf6e",fx:"leaf",hero:1,hs:.15,
   path:[[95,236,1],[70,215,.85],[110,195,.72],[80,175,.6],[120,160,.5],[100,140,.42],[130,120,.36]],m:{cre:[52,226],u:1.3},
   ms:{en:["TALL GRASS","MEADOW","RIVER BEND","PINE WOODS","SNOWLINE","SUMMIT"],tr:["UZUN ÇİMEN","ÇAYIR","NEHİR KIVRIMI","ÇAM ORMANI","KAR ÇİZGİSİ","ZİRVE"]}}
 };
 THEMES.daily={...THEMES.daily,side:1,fx:"petal"};THEMES.inf={...THEMES.daily,side:1,inf:1};
 let HPOS=[0,0,1],TH=THEMES.daily,CPATH=[[0,0,1],[0,0,1]],CLEN=[0,1],BLUR=null,PARTS=[];
 const CIMG=new Image();CIMG.onload=()=>{mkBlur();drawCv()};
-const FOG=new Image();FOG.src="img/daily_fog.png";let CAM={ok:0};
+const FOG=new Image();FOG.src="daily_fog.png";let CAM={ok:0};
 const HIMG=new Image();HIMG.onload=()=>drawCv();
 function imgW(){return TH.sheet?TH.sheet.fw:CIMG.naturalWidth}function imgH(){return TH.sheet?TH.sheet.fh:CIMG.naturalHeight}
 function mkBlur(){const W=imgW(),H=imgH(),w=Math.max(4,Math.round(W/28)),h=Math.max(4,Math.round(H/28));BLUR=document.createElement("canvas");BLUR.width=w;BLUR.height=h;const x=BLUR.getContext("2d");x.imageSmoothingEnabled=true;x.drawImage(CIMG,0,0,W,H,0,0,w,h)}
 function calcLen(){CLEN=[0];for(let i=1;i<CPATH.length;i++){const[a,b]=CPATH[i-1],[c,d]=CPATH[i];CLEN.push(CLEN[i-1]+Math.hypot(c-a,d-b))}}
-function setTheme(k){TH=THEMES[k]||THEMES.daily;CPATH=TH.path||[[0,0,1],[0,1,1]];calcLen();if(!TH.side&&!CIMG.src.endsWith(TH.img)){BLUR=null;CIMG.src=TH.img}if(SW){SW.x=SW.to=40;SW.walk=0;SW.react=null}const hs="img/hero_"+(k in THEMES&&k!=="inf"?k:"daily")+".webp";if(!HIMG.src.endsWith(hs))HIMG.src=hs;PARTS=[];const g=$("game");g.style.setProperty("--acc",TH.acc);g.classList.toggle("side",!!TH.side);g.dataset.th=k==="inf"?"daily":k in THEMES?k:"daily";g.classList.toggle("mech",!!TH.mech&&TH.mech!=="portal");MA=null}
+function setTheme(k){TH=THEMES[k]||THEMES.daily;CPATH=TH.path||[[0,0,1],[0,1,1]];calcLen();if(!TH.side&&!CIMG.src.endsWith(TH.img)){BLUR=null;CIMG.src=TH.img}if(SW){SW.x=SW.to=40;SW.walk=0;SW.react=null}const hs="hero_"+(k in THEMES&&k!=="inf"?k:"daily")+".webp";if(!HIMG.src.endsWith(hs))HIMG.src=hs;PARTS=[];const g=$("game");g.style.setProperty("--acc",TH.acc);g.classList.toggle("side",!!TH.side);g.dataset.th=k==="inf"?"daily":k in THEMES?k:"daily";g.classList.toggle("mech",!!TH.mech&&TH.mech!=="portal");MA=null}
 setTheme("daily");
 const HSP=["...KKKKKK...","..KHHHHHHK..",".KHHHHHHHHK.",".KRRRRRRRRKR",".KSSSSSSSSKR",".KSKSSSSKSK.",".KSSSSSSSSK.","..KSSSSSSK..","...KKKKKK...","..KRRBBBBK..",".KBRBBBBBBK.",".KBDBBBBDBK.","..KBBKKBBK..","..KKK..KKK.."];
 const HCOL={K:"#0d0b16",H:"#2b2140",R:"#ff4f6d",S:"#ffd9b3",B:"#5ec2ff",D:"#2f7fb8"};
@@ -1393,10 +1393,10 @@ function sizeCv(){const c=$("gcv");if(!c)return;dpr=Math.min(2,window.devicePixe
 let lastDraw=0;
 
 /* ================= side-scrolling journey (daily + infinite) ================= */
-const SD={};["torii","castle"].forEach(n=>{const im=new Image();im.src=`img/sd_${n}.png`;im.onload=()=>drawCv();SD[n]=im});
+const SD={};["torii","castle"].forEach(n=>{const im=new Image();im.src=`sd_${n}.png`;im.onload=()=>drawCv();SD[n]=im});
 const SLH=360,GY=290,LDAY=2400;
 const BIOMES=[{id:"sakura",fx:"petal",en:"Sakura Path",tr:"Kiraz Yolu"},{id:"autumn",fx:"maple",en:"Maple Valley",tr:"Akçaağaç Vadisi"},{id:"fuji",fx:"leaf",en:"Fuji Meadow",tr:"Fuji Çayırı"},{id:"snow",fx:"snow",en:"Snow Pass",tr:"Karlı Geçit"},{id:"bamboo",fx:"firefly",en:"Bamboo Grove",tr:"Bambu Ormanı"}];
-const BMC={};function bmLayers(b){if(BMC[b])return BMC[b];const o={};["sky","far","mid","near","ground"].forEach(n=>{const im=new Image();im.onload=()=>drawCv();im.src=`img/bm_${b}_${n}.webp`;o[n]=im});return BMC[b]=o}
+const BMC={};function bmLayers(b){if(BMC[b])return BMC[b];const o={};["sky","far","mid","near","ground"].forEach(n=>{const im=new Image();im.onload=()=>drawCv();im.src=`bm_${b}_${n}.webp`;o[n]=im});return BMC[b]=o}
 let BM=BIOMES[0],BMprev=null,BMfade=0;
 function setBiome(i,fade){const nb=BIOMES[((i%BIOMES.length)+BIOMES.length)%BIOMES.length];if(nb===BM)return;bmLayers(nb.id);if(fade){BMprev=BM;BMfade=performance.now()}BM=nb;PARTS=[];setTimeout(()=>bmLayers(BIOMES[(BIOMES.indexOf(nb)+1)%BIOMES.length].id),2000)}
 var SW={x:40,to:40,from:40,t0:0,dur:0,walk:0,react:null,fr:0};
@@ -1565,7 +1565,7 @@ function mechEvent(it){const gs=giantState();MA={t0:performance.now(),it,dead:gs
 function prevDeadCount(it){let d=total()-it.pts,i=0;while(i<GIANTS.length&&d>=GIANTS[i].hp){d-=GIANTS[i].hp;i++}return i}
 function loopMech(){}
 function heroAt(x,ox,oy,s,px,py,flip){HSP.forEach((row,j)=>[...row].forEach((ch,i)=>{const col=(TH.pal||{})[ch]||HCOL[ch];if(!col)return;x.fillStyle=col;const ii=flip?11-i:i;x.fillRect(ox+(px-6+ii)*s,oy+(py-14+j)*s,s+0.5,s+0.5)}))}
-const SP={scroll:{src:"img/fx_scroll.webp",c:6,n:12,fw:107,fh:103},chest:{src:"img/fx_chest.webp",c:5,n:15,fw:202,fh:174},portal:{src:"img/fx_portal.webp",c:5,n:15,fw:289,fh:182}};
+const SP={scroll:{src:"fx_scroll.webp",c:6,n:12,fw:107,fh:103},chest:{src:"fx_chest.webp",c:5,n:15,fw:202,fh:174},portal:{src:"fx_portal.webp",c:5,n:15,fw:289,fh:182}};
 Object.values(SP).forEach(o=>{o.img=new Image();if(!PACKS_ON)return;o.img.onload=()=>{const fr=k=>{const c=document.createElement("canvas");c.width=o.fw;c.height=o.fh;c.getContext("2d").drawImage(o.img,(k%o.c)*o.fw,Math.floor(k/o.c)*o.fh,o.fw,o.fh,0,0,o.fw,o.fh);return c.toDataURL()};o.first=fr(0);o.last=fr(o.n-1)};o.img.src=o.src});
 function sheetAt(x,o,f,cx,cy,w,al=1){if(!o.img.complete||!o.img.naturalWidth)return;f=Math.max(0,Math.min(o.n-1,f|0));const h=w*o.fh/o.fw;x.globalAlpha=al;x.drawImage(o.img,(f%o.c)*o.fw,Math.floor(f/o.c)*o.fh,o.fw,o.fh,cx-w/2,cy-h/2,w,h);x.globalAlpha=1}
 function drawMech(x,ox,oy,s,now){
