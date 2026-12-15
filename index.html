@@ -3,7 +3,19 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>AniRare</title>
+<title>AniRare - Daily Anime Krillion Trivia Game</title>
+<meta name="description" content="AniRare is a free anime Krillion-style trivia game: name the rarest anime or character that fits each prompt. Daily expedition, infinite mode, anime Wordle and online party with friends.">
+<link rel="canonical" href="https://serhateektiren.github.io/anirare/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="AniRare">
+<meta property="og:title" content="AniRare - Daily Anime Krillion Trivia Game">
+<meta property="og:description" content="AniRare is a free anime Krillion-style trivia game: name the rarest anime or character that fits each prompt. Daily expedition, infinite mode, anime Wordle and online party with friends.">
+<meta property="og:url" content="https://serhateektiren.github.io/anirare/">
+<meta property="og:image" content="https://serhateektiren.github.io/anirare/daily_bg.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#14112a">
+<link rel="icon" href="hero.png">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"VideoGame","name":"AniRare","url":"https://serhateektiren.github.io/anirare/","description":"AniRare is a free anime Krillion-style trivia game: name the rarest anime or character that fits each prompt. Daily expedition, infinite mode, anime Wordle and online party with friends.","genre":["Trivia","Quiz"],"gamePlatform":"Web browser","applicationCategory":"Game","inLanguage":["en","tr"],"offers":{"@type":"Offer","price":"0","priceCurrency":"USD"}}</script>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Dela+Gothic+One&family=Rubik:wght@400;500;700&family=Pixelify+Sans:wght@600;700&family=Silkscreen:wght@400;700&family=VT323&display=swap" rel="stylesheet">
@@ -430,6 +442,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
 .rseat b{font:700 13px Silkscreen,monospace;letter-spacing:1px;margin-top:4px}
 .rseat .hearts{font-size:13px;letter-spacing:2px}
 @media(max-width:640px){.mochi{width:40px;height:40px;border-radius:10px}.mochi span{font-size:19px}}
+.rseo{margin:6px auto 0;max-width:620px;text-align:center;font:12px/1.5 system-ui,sans-serif;color:rgba(220,226,255,.55)}
 /* packs paused */
 #rPacks,#rMenuM [data-go="packs"],#mTop{display:none!important}
 @keyframes fin{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
@@ -531,6 +544,7 @@ body.party .wrap{max-width:none;padding:0}body.party .wrap>header,body.party .wr
   </div>
   <p class="rload" id="loadMsg" aria-live="polite"></p>
   <div class="rfoot"><button id="rHowF" data-t="rHowU"></button><span>·</span><button id="rStatsF" data-t="rStatsU"></button><span>·</span><button id="rAboutF" data-t="rAboutU"></button></div>
+  <p class="rseo">AniRare – an anime Krillion-style trivia game: name the rarest anime answer.</p>
   <div hidden><button id="rParty"></button><button id="rPacks"></button><button id="rMenuB"></button><button id="rStatsL"></button><button id="rHowL"></button></div>
  </div>
 </section>
