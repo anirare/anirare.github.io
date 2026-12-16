@@ -1,6 +1,6 @@
-/* Fill these in from Supabase → Project Settings → API (Project URL and the "anon public" key).
-   The anon key is meant to be public; the tables are protected by the rules in supabase.sql. */
+/* Supabase project for scores, suggestions and online rooms.
+   The publishable key is meant to be public; the tables are protected by the rules in supabase.sql. */
 window.ANIRARE_CONFIG = {
-  supabaseUrl: "",
-  supabaseAnonKey: ""
+  supabaseUrl: "https://tvzcutgetncgdluowerp.supabase.co",
+  supabaseAnonKey: "sb_publishable_o2ZiheOucNZDzCpRpJxgDg_o5r2C07s"
 };
