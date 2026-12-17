@@ -1,7 +1,7 @@
 /* AniRare: home mode cards, Anime Wordle, Top Players (infinite) and the suggestion box */
 (function(){
 "use strict";
-const LG=()=>{try{return lang==="tr"?"tr":"en"}catch(e){return"en"}};
+const LG=()=>window.__lang==="tr"?"tr":"en";
 const $=id=>document.getElementById(id);
 const M={
  en:{kDaily:"DAILY · 7 PROMPTS",tDaily:"DAILY EXPEDITION",dDaily:"Seven prompts. The answer nobody else thinks of goes furthest.",
@@ -34,7 +34,7 @@ const M={
 const T=()=>M[LG()];
 const fmt=(s,o)=>s.replace(/\{(\w+)\}/g,(_,k)=>o[k]!=null?o[k]:"");
 const clock=()=>{try{return untilNext()}catch(e){return""}};
-const today=()=>{try{return dayNo()}catch(e){return 0}};
+const today=()=>{try{return window.dayNo()}catch(e){return 0}};
 
 /* ================= Anime Wordle ================= */
 /* 20 popular anime; each day takes one topic and one word from it. [word, c=character p=place t=thing, hint EN, hint TR] */
